@@ -1,0 +1,171 @@
+=== STOCK RECOMMENDATIONS [2026-12-01] ===
+Generated: 2026-12-01 03:24:29
+Universe: 5 HIGH-confidence picks
+
+  MARKET REGIME: BULL_VOLATILE
+  Bull trend intact but volatility elevated
+  SPY: 732.92 | 200-SMA: 731.27 | Vol: 32%
+
+  MACRO: NEUTRAL
+  Macro NEUTRAL: VIX 22.0 (elevated), yield curve flat, commodities contraction
+
+================================================================
+  STRONGEST SECTOR ETFs (passive alternative)
+================================================================
+  Use these if you want broad exposure to leading sectors
+  without picking individual stocks.
+
+  #1  XLP    Consumer Defensive
+         Food, beverage, household
+  #2  XLV    Healthcare ← already covered by your picks
+         Pharma, biotech, devices
+  #3  XLU    Utilities
+         Power, water
+
+
+#1  CTSH    (Score: 0.88 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Information Technology Services
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Strong momentum: +12% over 6 months
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 53 — healthy range
+        + MACD histogram positive
+        + ROE 17%
+        + PEG ratio 1.3
+        + Financial health EXCELLENT
+      Cons:
+        - No recent news found
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $63.39
+      Buy Zone: $60.22 — $63.39  (better entry on pullback)
+      Stop:     $57.19  (-10.0%, 2.5x ATR)
+      Target1:  $81.99  (+28.9%, take half off)
+      Target2:  $94.39  (+48.5%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#2  META    (Score: 0.87 | Confidence: HIGH)
+    Sector: Communication Services  |  Industry: Internet Content & Information
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Positive momentum: +6% over 6 months
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 51 — healthy range
+        + MACD histogram positive
+        + ROE 32%
+        + PEG ratio 1.3
+        + Revenue growing +26% YoY
+        + Financial health GOOD
+        + Strong RS vs SPY: +16% over 3 months
+      Cons:
+        - No recent news found
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $633.47
+      Buy Zone: $601.80 — $633.47  (better entry on pullback)
+      Stop:     $568.16  (-10.5%, 2.5x ATR)
+      Target1:  $829.39  (+30.5%, take half off)
+      Target2:  $960.00  (+51.1%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#3  MU      (Score: 0.82 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Semiconductors
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 44 — healthy range
+        + MACD histogram positive
+        + ROE 88%
+        + PEG ratio 0.1
+        + Revenue growing +379% YoY
+        + Financial health EXCELLENT
+      Cons:
+        - Negative 6-month momentum: -33%
+        - No recent news found
+        - RS vs SPY: -25% — underperforming
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $690.46
+      Buy Zone: $655.94 — $690.46  (better entry on pullback)
+      Stop:     $512.51  (-26.0%, 2.5x ATR)
+      Target1:  $1224.32  (+76.9%, take half off)
+      Target2:  $1580.23  (+128.5%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#4  RMD     (Score: 0.81 | Confidence: HIGH)
+    Sector: Healthcare  |  Industry: Medical Instruments & Supplies
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Strong momentum: +29% over 6 months
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 51 — healthy range
+        + MACD histogram positive
+        + ROE 26%
+        + PEG ratio 0.8
+        + Financial health EXCELLENT
+      Cons:
+        - No recent news found
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $239.20
+      Buy Zone: $227.24 — $239.20  (better entry on pullback)
+      Stop:     $221.16  (-7.7%, 2.5x ATR)
+      Target1:  $293.31  (+22.2%, take half off)
+      Target2:  $329.38  (+37.3%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#5  NBIX    (Score: 0.78 | Confidence: HIGH)
+    Sector: Healthcare  |  Industry: Drug Manufacturers - Specialty & Generic
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 59 — healthy range
+        + ROE 20%
+        + Revenue growing +41% YoY
+        + Financial health GOOD
+        + Strong RS vs SPY: +13% over 3 months
+      Cons:
+        - MACD histogram negative
+        - No recent news found
+
+      Verdict [BUY]: Buy — favourable risk/reward.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $166.82
+      Buy Zone: $158.48 — $166.82  (better entry on pullback)
+      Stop:     $153.12  (-8.4%, 2.5x ATR)
+      Target1:  $207.91  (+24.2%, take half off)
+      Target2:  $235.30  (+40.7%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+NOTE: Only stocks scoring >= 75% composite confidence shown.
+This is algorithmic output. Always do your own due diligence.
