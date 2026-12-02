@@ -1,0 +1,140 @@
+=== STOCK RECOMMENDATIONS [2026-12-02] ===
+Generated: 2026-12-02 11:28:53
+Universe: 4 HIGH-confidence picks
+
+  MARKET REGIME: BULL_VOLATILE
+  Bull trend intact but volatility elevated
+  SPY: 739.05 | 200-SMA: 731.58 | Vol: 32%
+
+  MACRO: NEUTRAL
+  Macro NEUTRAL: VIX 19.7 (elevated), yield curve flat, commodities contraction
+
+================================================================
+  STRONGEST SECTOR ETFs (passive alternative)
+================================================================
+  Use these if you want broad exposure to leading sectors
+  without picking individual stocks.
+
+  #1  XLP    Consumer Defensive
+         Food, beverage, household
+  #2  XLY    Consumer Cyclical
+         Retail, autos, leisure
+  #3  XLV    Healthcare ← already covered by your picks
+         Pharma, biotech, devices
+
+
+#1  FCNCA   (Score: 0.77 | Confidence: HIGH)
+    Sector: Financial Services  |  Industry: Banks - Regional
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Positive momentum: +10% over 6 months
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 47 — healthy range
+        + PEG ratio 0.4
+        + Financial health GOOD
+        + Strong RS vs SPY: +5% over 3 months
+      Cons:
+        - MACD histogram negative
+        - No recent news found
+
+      Verdict [BUY]: Buy — favourable risk/reward.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $2188.09
+      Buy Zone: $2078.69 — $2188.09  (better entry on pullback)
+      Stop:     $2016.21  (-8.1%, 2.5x ATR)
+      Target1:  $2703.73  (+23.2%, take half off)
+      Target2:  $3047.49  (+38.9%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#2  TEL     (Score: 0.76 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Electronic Components
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 57 — healthy range
+        + MACD histogram positive
+        + ROE 25%
+        + Revenue growing +12% YoY
+        + Financial health GOOD
+        + Strong RS vs SPY: +10% over 3 months
+      Cons:
+        - No recent news found
+
+      Verdict [BUY]: Buy — favourable risk/reward.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Consolidating in a base — accumulate gradually
+      Current:  $221.15
+      Buy Zone: $210.09 — $221.15  (better entry on pullback)
+      Stop:     $199.63  (-9.9%, 2.5x ATR)
+      Target1:  $285.70  (+28.8%, take half off)
+      Target2:  $328.73  (+48.2%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#3  NBIX    (Score: 0.76 | Confidence: HIGH)
+    Sector: Healthcare  |  Industry: Drug Manufacturers - Specialty & Generic
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Positive momentum: +8% over 6 months
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 59 — healthy range
+        + ROE 20%
+        + Revenue growing +41% YoY
+        + Financial health EXCELLENT
+        + Strong RS vs SPY: +10% over 3 months
+      Cons:
+        - MACD histogram negative
+        - No recent news found
+
+      Verdict [BUY]: Buy — favourable risk/reward.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $166.96
+      Buy Zone: $158.61 — $166.96  (better entry on pullback)
+      Stop:     $153.78  (-8.1%, 2.5x ATR)
+      Target1:  $206.50  (+23.3%, take half off)
+      Target2:  $232.86  (+39.1%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#4  MPWR    (Score: 0.76 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Semiconductors
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + RSI 57 — healthy range
+        + MACD histogram positive
+        + ROE 24%
+        + Revenue growing +63% YoY
+        + Financial health EXCELLENT
+        + Strong RS vs SPY: +20% over 3 months
+      Cons:
+        - Negative 6-month momentum: -12%
+        - No recent news found
+
+      Verdict [BUY]: Buy — favourable risk/reward.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Retest of breakout — prior resistance now support
+      Current:  $1425.77
+      Buy Zone: $1354.48 — $1425.77  (better entry on pullback)
+      Stop:     $1148.68  (-19.6%, 2.5x ATR)
+      Target1:  $2257.03  (+57.9%, take half off)
+      Target2:  $2811.20  (+96.8%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+NOTE: Only stocks scoring >= 75% composite confidence shown.
+This is algorithmic output. Always do your own due diligence.
