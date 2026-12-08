@@ -1,0 +1,83 @@
+=== STOCK RECOMMENDATIONS [2026-12-08] ===
+Generated: 2026-12-08 02:44:49
+Universe: 2 HIGH-confidence picks
+
+  MARKET REGIME: BEAR_VOLATILE
+  Confirmed downtrend with elevated fear
+  SPY: 721.14 | 200-SMA: 732.61 | Vol: 28%
+
+  MACRO: NEUTRAL
+  Macro NEUTRAL: VIX 23.3 (elevated), yield curve flat, commodities contraction
+
+================================================================
+  STRONGEST SECTOR ETFs (passive alternative)
+================================================================
+  Use these if you want broad exposure to leading sectors
+  without picking individual stocks.
+
+  #1  XLV    Healthcare
+         Pharma, biotech, devices
+  #2  XLP    Consumer Defensive
+         Food, beverage, household
+  #3  XLY    Consumer Cyclical
+         Retail, autos, leisure
+
+
+#1  FCNCA   (Score: 0.83 | Confidence: HIGH)
+    Sector: Financial Services  |  Industry: Banks - Regional
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Above 200-day SMA with SMA50 in uptrend
+        + PEG ratio 0.4
+        + Financial health GOOD
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - MACD histogram negative
+        - No recent news found
+
+      Verdict [HOLD]: Mixed signals — monitor closely.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $2022.58
+      Buy Zone: $1921.45 — $2022.58  (better entry on pullback)
+      Stop:     $1854.01  (-8.5%, 2.5x ATR)
+      Target1:  $2528.28  (+24.6%, take half off)
+      Target2:  $2865.42  (+41.3%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#2  ANET    (Score: 0.82 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Computer Hardware
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Strong momentum: +22% over 6 months
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 52 — healthy range
+        + MACD histogram positive
+        + ROE 34%
+        + PEG ratio 1.2
+        + Revenue growing +58% YoY
+        + Financial health GOOD
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - No recent news found
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $191.20
+      Buy Zone: $181.64 — $191.20  (better entry on pullback)
+      Stop:     $160.98  (-16.0%, 2.5x ATR)
+      Target1:  $281.85  (+47.0%, take half off)
+      Target2:  $342.29  (+78.6%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+NOTE: Only stocks scoring >= 82% composite confidence shown.
+This is algorithmic output. Always do your own due diligence.
