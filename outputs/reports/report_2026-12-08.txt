@@ -1,13 +1,13 @@
 === STOCK RECOMMENDATIONS [2026-12-08] ===
-Generated: 2026-12-08 02:44:49
-Universe: 2 HIGH-confidence picks
+Generated: 2026-12-08 23:53:56
+Universe: 5 HIGH-confidence picks
 
   MARKET REGIME: BEAR_VOLATILE
   Confirmed downtrend with elevated fear
-  SPY: 721.14 | 200-SMA: 732.61 | Vol: 28%
+  SPY: 724.36 | 200-SMA: 732.84 | Vol: 27%
 
   MACRO: NEUTRAL
-  Macro NEUTRAL: VIX 23.3 (elevated), yield curve flat, commodities contraction
+  Macro NEUTRAL: VIX 21.8 (elevated), yield curve flat, commodities contraction
 
 ================================================================
   STRONGEST SECTOR ETFs (passive alternative)
@@ -15,7 +15,7 @@ Universe: 2 HIGH-confidence picks
   Use these if you want broad exposure to leading sectors
   without picking individual stocks.
 
-  #1  XLV    Healthcare
+  #1  XLV    Healthcare ← already covered by your picks
          Pharma, biotech, devices
   #2  XLP    Consumer Defensive
          Food, beverage, household
@@ -23,44 +23,48 @@ Universe: 2 HIGH-confidence picks
          Retail, autos, leisure
 
 
-#1  FCNCA   (Score: 0.83 | Confidence: HIGH)
-    Sector: Financial Services  |  Industry: Banks - Regional
+#1  TSM     (Score: 0.89 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Semiconductors
 
     WHY IT WILL INCREASE:
       Pros:
         + Above 200-day SMA with SMA50 in uptrend
-        + PEG ratio 0.4
-        + Financial health GOOD
+        + RSI 39 — healthy range
+        + MACD histogram positive
+        + ROE 42%
+        + PEG ratio 0.7
+        + Revenue growing +51% YoY
+        + Financial health EXCELLENT
       Cons:
         - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
-        - MACD histogram negative
+        - Negative 6-month momentum: -21%
         - No recent news found
+        - RS vs SPY: -18% — underperforming
 
-      Verdict [HOLD]: Mixed signals — monitor closely.
+      Verdict [HOLD]: Buy — favourable risk/reward.
 
     TRADE PLAN (slippage-adjusted, 0.2% in/out):
       Setup:    Buy in the buy zone or scale in over 2-3 weeks
-      Current:  $2022.58
-      Buy Zone: $1921.45 — $2022.58  (better entry on pullback)
-      Stop:     $1854.01  (-8.5%, 2.5x ATR)
-      Target1:  $2528.28  (+24.6%, take half off)
-      Target2:  $2865.42  (+41.3%, take rest off)
+      Current:  $337.64
+      Buy Zone: $320.76 — $337.64  (better entry on pullback)
+      Stop:     $290.75  (-14.1%, 2.5x ATR)
+      Target1:  $478.30  (+41.3%, take half off)
+      Target2:  $572.08  (+69.0%, take rest off)
       Time:     Hold for ~90 days, reassess on earnings or major news
 
 ----------------------------------------------------------------
 
-#2  ANET    (Score: 0.82 | Confidence: HIGH)
-    Sector: Technology  |  Industry: Computer Hardware
+#2  AFRM    (Score: 0.88 | Confidence: HIGH)
+    Sector: Financial Services  |  Industry: Credit Services
 
     WHY IT WILL INCREASE:
       Pros:
-        + Strong momentum: +22% over 6 months
         + Above 200-day SMA with SMA50 in uptrend
-        + RSI 52 — healthy range
+        + RSI 47 — healthy range
         + MACD histogram positive
-        + ROE 34%
-        + PEG ratio 1.2
-        + Revenue growing +58% YoY
+        + ROE 44%
+        + PEG ratio 0.0
+        + Revenue growing +35% YoY
         + Financial health GOOD
       Cons:
         - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
@@ -70,11 +74,102 @@ Universe: 2 HIGH-confidence picks
 
     TRADE PLAN (slippage-adjusted, 0.2% in/out):
       Setup:    Buy in the buy zone or scale in over 2-3 weeks
-      Current:  $191.20
-      Buy Zone: $181.64 — $191.20  (better entry on pullback)
-      Stop:     $160.98  (-16.0%, 2.5x ATR)
-      Target1:  $281.85  (+47.0%, take half off)
-      Target2:  $342.29  (+78.6%, take rest off)
+      Current:  $63.46
+      Buy Zone: $60.29 — $63.46  (better entry on pullback)
+      Stop:     $55.36  (-13.0%, 2.5x ATR)
+      Target1:  $87.76  (+37.9%, take half off)
+      Target2:  $103.97  (+63.4%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#3  IT      (Score: 0.88 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Information Technology Services
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Strong momentum: +21% over 6 months
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 52 — healthy range
+        + MACD histogram positive
+        + ROE 366%
+        + PEG ratio 1.2
+        + Financial health GOOD
+        + Strong RS vs SPY: +18% over 3 months
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - No recent news found
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $191.17
+      Buy Zone: $181.61 — $191.17  (better entry on pullback)
+      Stop:     $171.84  (-10.3%, 2.5x ATR)
+      Target1:  $249.16  (+29.9%, take half off)
+      Target2:  $287.83  (+50.2%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#4  RMD     (Score: 0.84 | Confidence: HIGH)
+    Sector: Healthcare  |  Industry: Medical Instruments & Supplies
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Strong momentum: +22% over 6 months
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 51 — healthy range
+        + ROE 26%
+        + PEG ratio 0.8
+        + Financial health EXCELLENT
+        + Strong RS vs SPY: +15% over 3 months
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - MACD histogram negative
+        - No recent news found
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Consolidating in a base — accumulate gradually
+      Current:  $239.31
+      Buy Zone: $227.34 — $239.31  (better entry on pullback)
+      Stop:     $223.40  (-6.8%, 2.5x ATR)
+      Target1:  $287.03  (+19.5%, take half off)
+      Target2:  $318.84  (+32.8%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#5  ANET    (Score: 0.83 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Computer Hardware
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Strong momentum: +27% over 6 months
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 54 — healthy range
+        + MACD histogram positive
+        + ROE 34%
+        + PEG ratio 1.2
+        + Revenue growing +58% YoY
+        + Financial health GOOD
+        + Strong RS vs SPY: +5% over 3 months
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - No recent news found
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $193.62
+      Buy Zone: $183.94 — $193.62  (better entry on pullback)
+      Stop:     $164.63  (-15.2%, 2.5x ATR)
+      Target1:  $280.58  (+44.5%, take half off)
+      Target2:  $338.55  (+74.5%, take rest off)
       Time:     Hold for ~90 days, reassess on earnings or major news
 
 ----------------------------------------------------------------
