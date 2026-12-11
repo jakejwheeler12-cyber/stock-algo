@@ -1,0 +1,87 @@
+=== STOCK RECOMMENDATIONS [2026-12-11] ===
+Generated: 2026-12-11 06:18:56
+Universe: 2 HIGH-confidence picks
+
+  MARKET REGIME: BEAR_VOLATILE
+  Confirmed downtrend with elevated fear
+  SPY: 703.50 | 200-SMA: 733.13 | Vol: 28%
+
+  MACRO: HEADWIND
+  Macro HEADWIND: VIX 26.2 (fear), yield curve flat, commodities contraction
+
+================================================================
+  STRONGEST SECTOR ETFs (passive alternative)
+================================================================
+  Use these if you want broad exposure to leading sectors
+  without picking individual stocks.
+
+  #1  XLV    Healthcare
+         Pharma, biotech, devices
+  #2  XLP    Consumer Defensive
+         Food, beverage, household
+  #3  XLU    Utilities
+         Power, water
+
+
+#1  PDD     (Score: 0.87 | Confidence: HIGH)
+    Sector: Consumer Cyclical  |  Industry: Internet Retail
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Positive momentum: +8% over 6 months
+        + RSI 57 — healthy range
+        + MACD histogram positive
+        + ROE 21%
+        + PEG ratio 0.4
+        + Financial health EXCELLENT
+        + Strong RS vs SPY: +22% over 3 months
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - No recent news found
+        - No insider transactions in 90 days
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Retest of breakout — prior resistance now support
+      Current:  $87.46
+      Buy Zone: $83.09 — $87.46  (better entry on pullback)
+      Stop:     $80.34  (-8.3%, 2.5x ATR)
+      Target1:  $108.83  (+24.0%, take half off)
+      Target2:  $123.08  (+40.3%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#2  KB      (Score: 0.82 | Confidence: HIGH)
+    Sector: Financial Services  |  Industry: Banks - Regional
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Positive momentum: +9% over 6 months
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 46 — healthy range
+        + MACD histogram positive
+        + PEG ratio 1.0
+        + Financial health GOOD
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - No recent news found
+        - RS vs SPY: -8% — underperforming
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Consolidating in a base — accumulate gradually
+      Current:  $112.49
+      Buy Zone: $106.87 — $112.49  (better entry on pullback)
+      Stop:     $104.79  (-7.0%, 2.5x ATR)
+      Target1:  $135.60  (+20.1%, take half off)
+      Target2:  $151.00  (+33.8%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+      ⚠ Liquidity: $23.5M/day avg — keep position size moderate
+
+----------------------------------------------------------------
+
+NOTE: Only stocks scoring >= 82% composite confidence shown.
+This is algorithmic output. Always do your own due diligence.
