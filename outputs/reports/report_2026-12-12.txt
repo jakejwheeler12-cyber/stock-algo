@@ -1,0 +1,177 @@
+=== STOCK RECOMMENDATIONS [2026-12-12] ===
+Generated: 2026-12-12 06:17:12
+Universe: 5 HIGH-confidence picks
+
+  MARKET REGIME: BEAR_VOLATILE
+  Confirmed downtrend with elevated fear
+  SPY: 705.29 | 200-SMA: 733.24 | Vol: 28%
+
+  MACRO: NEUTRAL
+  Macro NEUTRAL: VIX 23.2 (elevated), yield curve flat, commodities contraction
+
+================================================================
+  STRONGEST SECTOR ETFs (passive alternative)
+================================================================
+  Use these if you want broad exposure to leading sectors
+  without picking individual stocks.
+
+  #1  XLV    Healthcare
+         Pharma, biotech, devices
+  #2  XLP    Consumer Defensive
+         Food, beverage, household
+  #3  XLY    Consumer Cyclical
+         Retail, autos, leisure
+
+
+#1  MU      (Score: 0.89 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Semiconductors
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 52 — healthy range
+        + MACD histogram positive
+        + ROE 88%
+        + PEG ratio 0.1
+        + Revenue growing +379% YoY
+        + Financial health EXCELLENT
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - Negative 6-month momentum: -23%
+        - No recent news found
+        - RS vs SPY: -12% — underperforming
+
+      Verdict [HOLD]: Buy — favourable risk/reward.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $756.75
+      Buy Zone: $718.91 — $756.75  (better entry on pullback)
+      Stop:     $601.37  (-20.7%, 2.5x ATR)
+      Target1:  $1222.88  (+61.2%, take half off)
+      Target2:  $1533.63  (+102.3%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#2  TSM     (Score: 0.88 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Semiconductors
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + RSI 40 — healthy range
+        + ROE 42%
+        + PEG ratio 0.6
+        + Revenue growing +51% YoY
+        + Financial health EXCELLENT
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - MACD histogram negative
+        - Negative 6-month momentum: -21%
+        - No recent news found
+        - RS vs SPY: -14% — underperforming
+
+      Verdict [HOLD]: Mixed signals — monitor closely.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $330.97
+      Buy Zone: $314.42 — $330.97  (better entry on pullback)
+      Stop:     $289.74  (-12.7%, 2.5x ATR)
+      Target1:  $454.66  (+37.0%, take half off)
+      Target2:  $537.13  (+61.9%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#3  AFRM    (Score: 0.88 | Confidence: HIGH)
+    Sector: Financial Services  |  Industry: Credit Services
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 54 — healthy range
+        + MACD histogram positive
+        + ROE 44%
+        + PEG ratio 0.0
+        + Revenue growing +35% YoY
+        + Financial health GOOD
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - No recent news found
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $66.17
+      Buy Zone: $62.86 — $66.17  (better entry on pullback)
+      Stop:     $57.57  (-13.2%, 2.5x ATR)
+      Target1:  $91.98  (+38.6%, take half off)
+      Target2:  $109.18  (+64.6%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#4  AVGO    (Score: 0.84 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Semiconductors
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + RSI 57 — healthy range
+        + MACD histogram positive
+        + ROE 47%
+        + PEG ratio 0.9
+        + Revenue growing +97% YoY
+        + Financial health EXCELLENT
+        + Strong RS vs SPY: +10% over 3 months
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - Negative 6-month momentum: -8%
+        - No recent news found
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $350.80
+      Buy Zone: $333.26 — $350.80  (better entry on pullback)
+      Stop:     $300.44  (-14.6%, 2.5x ATR)
+      Target1:  $501.87  (+42.7%, take half off)
+      Target2:  $602.58  (+71.4%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#5  NTRS    (Score: 0.83 | Confidence: HIGH)
+    Sector: Financial Services  |  Industry: Asset Management
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Above 200-day SMA with SMA50 in uptrend
+        + ROE 18%
+        + PEG ratio 0.9
+        + Revenue growing +12% YoY
+        + Financial health GOOD
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - MACD histogram negative
+        - Negative 6-month momentum: -11%
+        - No recent news found
+        - RS vs SPY: -8% — underperforming
+
+      Verdict [HOLD]: Mixed signals — monitor closely.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $154.38
+      Buy Zone: $146.66 — $154.38  (better entry on pullback)
+      Stop:     $142.76  (-7.7%, 2.5x ATR)
+      Target1:  $189.24  (+22.2%, take half off)
+      Target2:  $212.48  (+37.2%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+NOTE: Only stocks scoring >= 82% composite confidence shown.
+This is algorithmic output. Always do your own due diligence.
