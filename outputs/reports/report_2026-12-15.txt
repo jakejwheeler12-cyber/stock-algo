@@ -1,0 +1,137 @@
+=== STOCK RECOMMENDATIONS [2026-12-15] ===
+Generated: 2026-12-15 10:28:05
+Universe: 4 HIGH-confidence picks
+
+  MARKET REGIME: BEAR_VOLATILE
+  Confirmed downtrend with elevated fear
+  SPY: 697.43 | 200-SMA: 733.32 | Vol: 28%
+
+  MACRO: NEUTRAL
+  Macro NEUTRAL: VIX 23.8 (elevated), yield curve flat, commodities contraction
+
+================================================================
+  STRONGEST SECTOR ETFs (passive alternative)
+================================================================
+  Use these if you want broad exposure to leading sectors
+  without picking individual stocks.
+
+  #1  XLP    Consumer Defensive
+         Food, beverage, household
+  #2  XLV    Healthcare ← already covered by your picks
+         Pharma, biotech, devices
+  #3  XLY    Consumer Cyclical
+         Retail, autos, leisure
+
+
+#1  ALGN    (Score: 0.77 | Confidence: MEDIUM)
+    Sector: Healthcare  |  Industry: Medical Instruments & Supplies
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Financial health EXCELLENT
+        + Strong RS vs SPY: +5% over 3 months
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - MACD histogram negative
+        - Negative 6-month momentum: -20%
+        - No recent news found
+        - No insider transactions in 90 days
+
+      Verdict [HOLD]: Risk outweighs reward — avoid or reduce.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $142.94
+      Buy Zone: $135.79 — $142.94  (better entry on pullback)
+      Stop:     $129.29  (-9.8%, 2.5x ATR)
+      Target1:  $183.90  (+28.3%, take half off)
+      Target2:  $211.21  (+47.4%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#2  RYAAY   (Score: 0.77 | Confidence: MEDIUM)
+    Sector: Industrials  |  Industry: Airlines
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + RSI 56 — healthy range
+        + MACD histogram positive
+        + ROE 17%
+        + Financial health GOOD
+        + Strong RS vs SPY: +21% over 3 months
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - Negative 6-month momentum: -5%
+        - No recent news found
+        - No insider transactions in 90 days
+
+      Verdict [HOLD]: Buy — favourable risk/reward.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $58.05
+      Buy Zone: $55.15 — $58.05  (better entry on pullback)
+      Stop:     $53.70  (-7.7%, 2.5x ATR)
+      Target1:  $71.11  (+22.1%, take half off)
+      Target2:  $79.81  (+37.1%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#3  CFG     (Score: 0.76 | Confidence: MEDIUM)
+    Sector: Financial Services  |  Industry: Banks - Regional
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Revenue growing +12% YoY
+        + Financial health EXCELLENT
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - MACD histogram negative
+        - Negative 6-month momentum: -18%
+        - No recent news found
+        - RS vs SPY: -16% — underperforming
+
+      Verdict [HOLD]: Risk outweighs reward — avoid or reduce.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $53.77
+      Buy Zone: $51.08 — $53.77  (better entry on pullback)
+      Stop:     $49.49  (-8.2%, 2.5x ATR)
+      Target1:  $66.60  (+23.5%, take half off)
+      Target2:  $75.15  (+39.4%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#4  NOC     (Score: 0.70 | Confidence: MEDIUM)
+    Sector: Industrials  |  Industry: Aerospace & Defense
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Positive momentum: +6% over 6 months
+        + MACD histogram positive
+        + ROE 26%
+        + Financial health GOOD
+        + Strong RS vs SPY: +18% over 3 months
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - No recent news found
+
+      Verdict [BUY]: Buy — favourable risk/reward.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Retest of breakout — prior resistance now support
+      Current:  $574.49
+      Buy Zone: $545.77 — $574.49  (better entry on pullback)
+      Stop:     $544.20  (-5.5%, 2.5x ATR)
+      Target1:  $665.37  (+15.4%, take half off)
+      Target2:  $725.96  (+26.0%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+NOTE: Only stocks scoring >= 82% composite confidence shown.
+This is algorithmic output. Always do your own due diligence.
