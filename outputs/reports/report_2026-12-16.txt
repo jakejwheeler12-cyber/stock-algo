@@ -1,13 +1,13 @@
 === STOCK RECOMMENDATIONS [2026-12-16] ===
-Generated: 2026-12-16 06:14:31
+Generated: 2026-12-16 21:29:40
 Universe: 5 HIGH-confidence picks
 
   MARKET REGIME: BEAR_VOLATILE
   Confirmed downtrend with elevated fear
-  SPY: nan | 200-SMA: nan | Vol: nan%
+  SPY: 696.15 | 200-SMA: 733.47 | Vol: 28%
 
   MACRO: NEUTRAL
-  Macro NEUTRAL: VIX 24.6 (elevated), yield curve flat, commodities contraction
+  Macro NEUTRAL: VIX 23.7 (elevated), yield curve flat, commodities contraction
 
 ================================================================
   STRONGEST SECTOR ETFs (passive alternative)
@@ -19,118 +19,109 @@ Universe: 5 HIGH-confidence picks
          Food, beverage, household
   #2  XLV    Healthcare
          Pharma, biotech, devices
-  #3  XLY    Consumer Cyclical
-         Retail, autos, leisure
+  #3  XLRE   Real Estate
+         REITs
 
 
-#1  MU      (Score: 0.87 | Confidence: HIGH)
+#1  TSM     (Score: 0.88 | Confidence: HIGH)
     Sector: Technology  |  Industry: Semiconductors
 
     WHY IT WILL INCREASE:
       Pros:
-        + Above 200-day SMA with SMA50 in uptrend
-        + RSI 50 — healthy range
-        + MACD histogram positive
-        + ROE 88%
-        + PEG ratio 0.1
-        + Revenue growing +379% YoY
+        + RSI 43 — healthy range
+        + ROE 42%
+        + PEG ratio 0.6
+        + Revenue growing +51% YoY
         + Financial health EXCELLENT
       Cons:
         - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - MACD histogram negative
+        - Negative 6-month momentum: -22%
         - No recent news found
-        - RS vs SPY: -14% — underperforming
+        - RS vs SPY: -15% — underperforming
 
-      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+      Verdict [HOLD]: Mixed signals — monitor closely.
 
     TRADE PLAN (slippage-adjusted, 0.2% in/out):
       Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $333.40
+      Buy Zone: $316.73 — $333.40  (better entry on pullback)
+      Stop:     $294.81  (-11.8%, 2.5x ATR)
+      Target1:  $449.17  (+34.3%, take half off)
+      Target2:  $526.35  (+57.5%, take rest off)
       Time:     Hold for ~90 days, reassess on earnings or major news
 
 ----------------------------------------------------------------
 
-#2  SMCI    (Score: 0.86 | Confidence: HIGH)
-    Sector: Technology  |  Industry: Computer Hardware
-
-    WHY IT WILL INCREASE:
-      Pros:
-        + RSI 36 — healthy range
-        + MACD histogram positive
-        + ROE 32%
-        + PEG ratio 0.1
-        + Revenue growing +298% YoY
-        + Financial health GOOD
-      Cons:
-        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
-        - No recent news found
-        - RS vs SPY: -36% — underperforming
-
-      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
-
-    TRADE PLAN (slippage-adjusted, 0.2% in/out):
-      Setup:    Buy in the buy zone or scale in over 2-3 weeks
-      Time:     Hold for ~90 days, reassess on earnings or major news
-
-----------------------------------------------------------------
-
-#3  AFRM    (Score: 0.85 | Confidence: HIGH)
-    Sector: Financial Services  |  Industry: Credit Services
+#2  MFG     (Score: 0.85 | Confidence: HIGH)
+    Sector: Financial Services  |  Industry: Banks - Regional
 
     WHY IT WILL INCREASE:
       Pros:
         + Above 200-day SMA with SMA50 in uptrend
-        + RSI 50 — healthy range
-        + MACD histogram positive
-        + ROE 44%
-        + PEG ratio 0.0
-        + Revenue growing +35% YoY
+        + PEG ratio 0.6
+        + Revenue growing +18% YoY
         + Financial health GOOD
       Cons:
         - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - MACD histogram negative
+        - Negative 6-month momentum: -15%
         - No recent news found
+        - RS vs SPY: -15% — underperforming
 
-      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+      Verdict [HOLD]: Risk outweighs reward — avoid or reduce.
 
     TRADE PLAN (slippage-adjusted, 0.2% in/out):
       Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $8.65
+      Buy Zone: $8.22 — $8.65  (better entry on pullback)
+      Stop:     $7.94  (-8.5%, 2.5x ATR)
+      Target1:  $10.79  (+24.4%, take half off)
+      Target2:  $12.22  (+40.9%, take rest off)
       Time:     Hold for ~90 days, reassess on earnings or major news
 
 ----------------------------------------------------------------
 
-#4  UMC     (Score: 0.85 | Confidence: HIGH)
-    Sector: Technology  |  Industry: Semiconductors
-
-    WHY IT WILL INCREASE:
-      Pros:
-        + RSI 36 — healthy range
-        + MACD histogram positive
-        + ROE 20%
-        + PEG ratio 0.9
-        + Revenue growing +26% YoY
-        + Financial health EXCELLENT
-      Cons:
-        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
-        - No recent news found
-        - RS vs SPY: -38% — underperforming
-
-      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
-
-    TRADE PLAN (slippage-adjusted, 0.2% in/out):
-      Setup:    Buy in the buy zone or scale in over 2-3 weeks
-      Time:     Hold for ~90 days, reassess on earnings or major news
-
-----------------------------------------------------------------
-
-#5  VIRT    (Score: 0.85 | Confidence: HIGH)
-    Sector: Financial Services  |  Industry: Capital Markets
+#3  TROW    (Score: 0.85 | Confidence: HIGH)
+    Sector: Financial Services  |  Industry: Asset Management
 
     WHY IT WILL INCREASE:
       Pros:
         + Above 200-day SMA with SMA50 in uptrend
-        + RSI 44 — healthy range
-        + ROE 57%
-        + PEG ratio 0.7
-        + Revenue growing +46% YoY
+        + ROE 18%
         + Financial health GOOD
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - MACD histogram negative
+        - Negative 6-month momentum: -14%
+        - No recent news found
+
+      Verdict [HOLD]: Risk outweighs reward — avoid or reduce.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $92.10
+      Buy Zone: $87.49 — $92.10  (better entry on pullback)
+      Stop:     $84.81  (-8.1%, 2.5x ATR)
+      Target1:  $113.96  (+23.3%, take half off)
+      Target2:  $128.54  (+39.2%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#4  TOST    (Score: 0.84 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Software - Infrastructure
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Strong momentum: +29% over 6 months
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 40 — healthy range
+        + ROE 26%
+        + PEG ratio 0.3
+        + Revenue growing +21% YoY
+        + Financial health GOOD
+        + Strong RS vs SPY: +12% over 3 months
       Cons:
         - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
         - MACD histogram negative
@@ -140,6 +131,39 @@ Universe: 5 HIGH-confidence picks
 
     TRADE PLAN (slippage-adjusted, 0.2% in/out):
       Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $31.43
+      Buy Zone: $29.86 — $31.43  (better entry on pullback)
+      Stop:     $27.75  (-11.9%, 2.5x ATR)
+      Target1:  $42.47  (+34.7%, take half off)
+      Target2:  $49.83  (+58.1%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#5  NU      (Score: 0.84 | Confidence: HIGH)
+    Sector: Financial Services  |  Industry: Banks - Regional
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + RSI 48 — healthy range
+        + MACD histogram positive
+        + ROE 31%
+        + PEG ratio 0.1
+        + Revenue growing +34% YoY
+        + Financial health EXCELLENT
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - No recent news found
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $12.32
+      Buy Zone: $11.70 — $12.32  (better entry on pullback)
+      Stop:     $11.07  (-10.3%, 2.5x ATR)
+      Target1:  $16.07  (+30.0%, take half off)
+      Target2:  $18.57  (+50.3%, take rest off)
       Time:     Hold for ~90 days, reassess on earnings or major news
 
 ----------------------------------------------------------------
