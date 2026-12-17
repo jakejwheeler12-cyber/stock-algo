@@ -1,0 +1,174 @@
+=== STOCK RECOMMENDATIONS [2026-12-17] ===
+Generated: 2026-12-17 18:09:47
+Universe: 5 HIGH-confidence picks
+
+  MARKET REGIME: BEAR_VOLATILE
+  Confirmed downtrend with elevated fear
+  SPY: 717.08 | 200-SMA: 733.65 | Vol: 30%
+
+  MACRO: NEUTRAL
+  Macro NEUTRAL: VIX 20.6 (elevated), yield curve flat, commodities contraction
+
+================================================================
+  STRONGEST SECTOR ETFs (passive alternative)
+================================================================
+  Use these if you want broad exposure to leading sectors
+  without picking individual stocks.
+
+  #1  XLP    Consumer Defensive
+         Food, beverage, household
+  #2  XLV    Healthcare
+         Pharma, biotech, devices
+  #3  XLRE   Real Estate
+         REITs
+
+
+#1  TSM     (Score: 0.88 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Semiconductors
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + RSI 50 — healthy range
+        + MACD histogram positive
+        + ROE 42%
+        + PEG ratio 0.6
+        + Revenue growing +51% YoY
+        + Financial health EXCELLENT
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - Negative 6-month momentum: -23%
+        - No recent news found
+        - RS vs SPY: -13% — underperforming
+
+      Verdict [HOLD]: Buy — favourable risk/reward.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $354.86
+      Buy Zone: $337.12 — $354.86  (better entry on pullback)
+      Stop:     $314.12  (-11.7%, 2.5x ATR)
+      Target1:  $477.08  (+34.0%, take half off)
+      Target2:  $558.57  (+57.0%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#2  IT      (Score: 0.88 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Information Technology Services
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Strong momentum: +31% over 6 months
+        + Above 200-day SMA with SMA50 in uptrend
+        + ROE 366%
+        + PEG ratio 1.1
+        + Financial health GOOD
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - MACD histogram negative
+        - No recent news found
+
+      Verdict [HOLD]: Buy — favourable risk/reward.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $166.50
+      Buy Zone: $158.17 — $166.50  (better entry on pullback)
+      Stop:     $147.65  (-11.5%, 2.5x ATR)
+      Target1:  $223.05  (+33.6%, take half off)
+      Target2:  $260.75  (+56.2%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#3  AFRM    (Score: 0.87 | Confidence: HIGH)
+    Sector: Financial Services  |  Industry: Credit Services
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 58 — healthy range
+        + MACD histogram positive
+        + ROE 44%
+        + PEG ratio 0.0
+        + Revenue growing +35% YoY
+        + Financial health GOOD
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - Negative 6-month momentum: -7%
+        - No recent news found
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Strong breakout — buy on a pullback, not at the top
+      Current:  $68.55
+      Buy Zone: $65.12 — $68.55  (better entry on pullback)
+      Stop:     $60.63  (-11.8%, 2.5x ATR)
+      Target1:  $92.31  (+34.3%, take half off)
+      Target2:  $108.16  (+57.4%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#4  PDD     (Score: 0.87 | Confidence: HIGH)
+    Sector: Consumer Cyclical  |  Industry: Internet Retail
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Positive momentum: +8% over 6 months
+        + RSI 52 — healthy range
+        + ROE 21%
+        + PEG ratio 0.4
+        + Financial health EXCELLENT
+        + Strong RS vs SPY: +16% over 3 months
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - MACD histogram negative
+        - No recent news found
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $86.22
+      Buy Zone: $81.91 — $86.22  (better entry on pullback)
+      Stop:     $79.25  (-8.3%, 2.5x ATR)
+      Target1:  $107.14  (+23.9%, take half off)
+      Target2:  $121.08  (+40.0%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#5  MU      (Score: 0.87 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Semiconductors
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + RSI 59 — healthy range
+        + MACD histogram positive
+        + ROE 88%
+        + PEG ratio 0.1
+        + Revenue growing +379% YoY
+        + Financial health EXCELLENT
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - Negative 6-month momentum: -26%
+        - No recent news found
+        - RS vs SPY: -12% — underperforming
+
+      Verdict [HOLD]: Buy — favourable risk/reward.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Strong breakout — buy on a pullback, not at the top
+      Current:  $837.41
+      Buy Zone: $795.53 — $837.41  (better entry on pullback)
+      Stop:     $691.85  (-17.6%, 2.5x ATR)
+      Target1:  $1274.08  (+51.7%, take half off)
+      Target2:  $1565.20  (+86.5%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+NOTE: Only stocks scoring >= 82% composite confidence shown.
+This is algorithmic output. Always do your own due diligence.
