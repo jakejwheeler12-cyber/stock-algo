@@ -1,0 +1,173 @@
+=== STOCK RECOMMENDATIONS [2026-12-21] ===
+Generated: 2026-12-21 21:25:25
+Universe: 5 HIGH-confidence picks
+
+  MARKET REGIME: BEAR_VOLATILE
+  Confirmed downtrend with elevated fear
+  SPY: 731.48 | 200-SMA: 731.88 | Vol: 27%
+
+  MACRO: NEUTRAL
+  Macro NEUTRAL: VIX 17.0 (calm), yield curve flat, commodities contraction
+
+================================================================
+  STRONGEST SECTOR ETFs (passive alternative)
+================================================================
+  Use these if you want broad exposure to leading sectors
+  without picking individual stocks.
+
+  #1  XLU    Utilities
+         Power, water
+  #2  XLP    Consumer Defensive
+         Food, beverage, household
+  #3  XLV    Healthcare
+         Pharma, biotech, devices
+
+
+#1  MU      (Score: 0.89 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Semiconductors
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + RSI 54 — healthy range
+        + MACD histogram positive
+        + ROE 104%
+        + PEG ratio 0.1
+        + Revenue growing +366% YoY
+        + Financial health EXCELLENT
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - Negative 6-month momentum: -24%
+        - No recent news found
+        - RS vs SPY: -23% — underperforming
+
+      Verdict [HOLD]: Buy — favourable risk/reward.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $800.00
+      Buy Zone: $760.00 — $800.00  (better entry on pullback)
+      Stop:     $646.32  (-19.4%, 2.5x ATR)
+      Target1:  $1261.05  (+57.2%, take half off)
+      Target2:  $1568.42  (+95.7%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#2  PDD     (Score: 0.87 | Confidence: HIGH)
+    Sector: Consumer Cyclical  |  Industry: Internet Retail
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Strong momentum: +15% over 6 months
+        + RSI 55 — healthy range
+        + ROE 21%
+        + PEG ratio 0.4
+        + Financial health EXCELLENT
+        + Strong RS vs SPY: +15% over 3 months
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - MACD histogram negative
+        - No recent news found
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $87.74
+      Buy Zone: $83.35 — $87.74  (better entry on pullback)
+      Stop:     $81.17  (-7.7%, 2.5x ATR)
+      Target1:  $107.45  (+22.1%, take half off)
+      Target2:  $120.59  (+37.0%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#3  VIRT    (Score: 0.87 | Confidence: HIGH)
+    Sector: Financial Services  |  Industry: Capital Markets
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 42 — healthy range
+        + ROE 57%
+        + PEG ratio 0.7
+        + Revenue growing +46% YoY
+        + Financial health GOOD
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - MACD histogram negative
+        - Negative 6-month momentum: -17%
+        - No recent news found
+
+      Verdict [HOLD]: Buy — favourable risk/reward.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $52.21
+      Buy Zone: $49.60 — $52.21  (better entry on pullback)
+      Stop:     $44.24  (-15.5%, 2.5x ATR)
+      Target1:  $76.12  (+45.4%, take half off)
+      Target2:  $92.06  (+75.9%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#4  MFG     (Score: 0.86 | Confidence: HIGH)
+    Sector: Financial Services  |  Industry: Banks - Regional
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 48 — healthy range
+        + PEG ratio 0.6
+        + Revenue growing +18% YoY
+        + Financial health GOOD
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - MACD histogram negative
+        - No recent news found
+        - RS vs SPY: -9% — underperforming
+
+      Verdict [HOLD]: Buy — favourable risk/reward.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $9.36
+      Buy Zone: $8.89 — $9.36  (better entry on pullback)
+      Stop:     $8.66  (-7.7%, 2.5x ATR)
+      Target1:  $11.47  (+22.1%, take half off)
+      Target2:  $12.87  (+37.1%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#5  TROW    (Score: 0.85 | Confidence: HIGH)
+    Sector: Financial Services  |  Industry: Asset Management
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 36 — healthy range
+        + ROE 18%
+        + Financial health GOOD
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - MACD histogram negative
+        - Negative 6-month momentum: -9%
+        - No recent news found
+
+      Verdict [HOLD]: Mixed signals — monitor closely.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $94.02
+      Buy Zone: $89.32 — $94.02  (better entry on pullback)
+      Stop:     $88.00  (-6.6%, 2.5x ATR)
+      Target1:  $112.08  (+18.8%, take half off)
+      Target2:  $124.13  (+31.6%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+NOTE: Only stocks scoring >= 82% composite confidence shown.
+This is algorithmic output. Always do your own due diligence.
