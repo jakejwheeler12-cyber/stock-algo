@@ -1,0 +1,143 @@
+=== STOCK RECOMMENDATIONS [2026-12-22] ===
+Generated: 2026-12-22 19:48:07
+Universe: 4 HIGH-confidence picks
+
+  MARKET REGIME: BEAR_VOLATILE
+  Confirmed downtrend with elevated fear
+  SPY: 727.64 | 200-SMA: 732.16 | Vol: 21%
+
+  MACRO: NEUTRAL
+  Macro NEUTRAL: VIX 17.5 (calm), yield curve flat, commodities contraction
+
+================================================================
+  STRONGEST SECTOR ETFs (passive alternative)
+================================================================
+  Use these if you want broad exposure to leading sectors
+  without picking individual stocks.
+
+  #1  XLU    Utilities
+         Power, water
+  #2  XLP    Consumer Defensive
+         Food, beverage, household
+  #3  XLY    Consumer Cyclical
+         Retail, autos, leisure
+
+
+#1  CTSH    (Score: 0.87 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Information Technology Services
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Strong momentum: +45% over 6 months
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 43 — healthy range
+        + ROE 17%
+        + PEG ratio 1.2
+        + Financial health GOOD
+        + Strong RS vs SPY: +6% over 3 months
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - MACD histogram negative
+        - No recent news found
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $59.55
+      Buy Zone: $56.57 — $59.55  (better entry on pullback)
+      Stop:     $54.37  (-8.9%, 2.5x ATR)
+      Target1:  $75.09  (+25.7%, take half off)
+      Target2:  $85.46  (+43.1%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#2  MFG     (Score: 0.86 | Confidence: HIGH)
+    Sector: Financial Services  |  Industry: Banks - Regional
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 47 — healthy range
+        + PEG ratio 0.7
+        + Revenue growing +18% YoY
+        + Financial health GOOD
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - MACD histogram negative
+        - No recent news found
+        - RS vs SPY: -9% — underperforming
+
+      Verdict [HOLD]: Buy — favourable risk/reward.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $9.27
+      Buy Zone: $8.81 — $9.27  (better entry on pullback)
+      Stop:     $8.62  (-7.2%, 2.5x ATR)
+      Target1:  $11.23  (+20.7%, take half off)
+      Target2:  $12.54  (+34.8%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#3  INFY    (Score: 0.83 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Information Technology Services
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Positive momentum: +10% over 6 months
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 42 — healthy range
+        + ROE 30%
+        + Financial health GOOD
+        + Strong RS vs SPY: +18% over 3 months
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - MACD histogram negative
+        - No recent news found
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $12.06
+      Buy Zone: $11.46 — $12.06  (better entry on pullback)
+      Stop:     $11.27  (-6.8%, 2.5x ATR)
+      Target1:  $14.44  (+19.4%, take half off)
+      Target2:  $16.03  (+32.5%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#4  FUTU    (Score: 0.83 | Confidence: HIGH)
+    Sector: Financial Services  |  Industry: Capital Markets
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + RSI 49 — healthy range
+        + MACD histogram positive
+        + ROE 28%
+        + Financial health GOOD
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - Negative 6-month momentum: -7%
+        - No recent news found
+        - RS vs SPY: -13% — underperforming
+
+      Verdict [HOLD]: Mixed signals — monitor closely.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $91.00
+      Buy Zone: $86.45 — $91.00  (better entry on pullback)
+      Stop:     $83.25  (-8.7%, 2.5x ATR)
+      Target1:  $114.25  (+25.2%, take half off)
+      Target2:  $129.75  (+42.2%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+NOTE: Only stocks scoring >= 82% composite confidence shown.
+This is algorithmic output. Always do your own due diligence.
