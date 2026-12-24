@@ -1,0 +1,168 @@
+=== STOCK RECOMMENDATIONS [2026-12-24] ===
+Generated: 2026-12-24 19:22:22
+Universe: 5 HIGH-confidence picks
+
+  MARKET REGIME: BULL_VOLATILE
+  Bull trend intact but volatility elevated
+  SPY: 740.23 | 200-SMA: 732.85 | Vol: 21%
+
+  MACRO: NEUTRAL
+  Macro NEUTRAL: VIX 14.8 (calm), yield curve flat, commodities contraction
+
+================================================================
+  STRONGEST SECTOR ETFs (passive alternative)
+================================================================
+  Use these if you want broad exposure to leading sectors
+  without picking individual stocks.
+
+  #1  XLU    Utilities
+         Power, water
+  #2  XLRE   Real Estate
+         REITs
+  #3  XLP    Consumer Defensive
+         Food, beverage, household
+
+
+#1  TWLO    (Score: 0.82 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Software - Infrastructure
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 43 — healthy range
+        + MACD histogram positive
+        + PEG ratio 0.0
+        + Revenue growing +20% YoY
+        + Financial health GOOD
+      Cons:
+        - Negative 6-month momentum: -8%
+        - No recent news found
+        - RS vs SPY: -34% — underperforming
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $176.22
+      Buy Zone: $167.41 — $176.22  (better entry on pullback)
+      Stop:     $157.23  (-11.0%, 2.5x ATR)
+      Target1:  $233.19  (+31.9%, take half off)
+      Target2:  $271.17  (+53.5%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#2  HDB     (Score: 0.80 | Confidence: HIGH)
+    Sector: Financial Services  |  Industry: Banks - Regional
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Positive momentum: +9% over 6 months
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 56 — healthy range
+        + Revenue growing +81% YoY
+        + Financial health GOOD
+        + Strong RS vs SPY: +27% over 3 months
+      Cons:
+        - MACD histogram negative
+        - No recent news found
+
+      Verdict [BUY]: Buy — favourable risk/reward.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $28.16
+      Buy Zone: $26.75 — $28.16  (better entry on pullback)
+      Stop:     $26.93  (-4.6%, 2.5x ATR)
+      Target1:  $31.84  (+12.7%, take half off)
+      Target2:  $34.29  (+21.4%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#3  CI      (Score: 0.78 | Confidence: HIGH)
+    Sector: Healthcare  |  Industry: Healthcare Plans
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 47 — healthy range
+        + MACD histogram positive
+        + ROE 16%
+        + Financial health GOOD
+      Cons:
+        - Negative 6-month momentum: -5%
+        - No recent news found
+
+      Verdict [BUY]: Buy — favourable risk/reward.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $264.71
+      Buy Zone: $251.47 — $264.71  (better entry on pullback)
+      Stop:     $250.45  (-5.6%, 2.5x ATR)
+      Target1:  $307.49  (+15.8%, take half off)
+      Target2:  $336.00  (+26.5%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#4  AFRM    (Score: 0.78 | Confidence: HIGH)
+    Sector: Financial Services  |  Industry: Credit Services
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + RSI 58 — healthy range
+        + MACD histogram positive
+        + ROE 44%
+        + PEG ratio 0.0
+        + Revenue growing +35% YoY
+        + Financial health GOOD
+      Cons:
+        - Negative 6-month momentum: -13%
+        - No recent news found
+
+      Verdict [BUY]: Buy — favourable risk/reward.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Retest of breakout — prior resistance now support
+      Current:  $68.82
+      Buy Zone: $65.38 — $68.82  (better entry on pullback)
+      Stop:     $61.88  (-10.3%, 2.5x ATR)
+      Target1:  $89.65  (+29.9%, take half off)
+      Target2:  $103.53  (+50.0%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#5  HPE     (Score: 0.78 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Communication Equipment
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Strong momentum: +17% over 6 months
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 59 — healthy range
+        + MACD histogram positive
+        + ROE 17%
+        + Revenue growing +50% YoY
+        + Financial health GOOD
+      Cons:
+        - No recent news found
+        - RS vs SPY: -16% — underperforming
+
+      Verdict [BUY]: Buy — favourable risk/reward.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Strong breakout — buy on a pullback, not at the top
+      Current:  $50.92
+      Buy Zone: $48.37 — $50.92  (better entry on pullback)
+      Stop:     $45.21  (-11.4%, 2.5x ATR)
+      Target1:  $68.06  (+33.3%, take half off)
+      Target2:  $79.49  (+55.7%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+NOTE: Only stocks scoring >= 75% composite confidence shown.
+This is algorithmic output. Always do your own due diligence.
