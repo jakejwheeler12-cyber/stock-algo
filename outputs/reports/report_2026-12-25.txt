@@ -1,0 +1,169 @@
+=== STOCK RECOMMENDATIONS [2026-12-25] ===
+Generated: 2026-12-25 19:10:12
+Universe: 5 HIGH-confidence picks
+
+  MARKET REGIME: BULL_VOLATILE
+  Bull trend intact but volatility elevated
+  SPY: 740.23 | 200-SMA: 732.85 | Vol: 21%
+
+  MACRO: NEUTRAL
+  Macro NEUTRAL: VIX 14.8 (calm), yield curve flat, commodities contraction
+
+================================================================
+  STRONGEST SECTOR ETFs (passive alternative)
+================================================================
+  Use these if you want broad exposure to leading sectors
+  without picking individual stocks.
+
+  #1  XLU    Utilities
+         Power, water
+  #2  XLRE   Real Estate
+         REITs
+  #3  XLP    Consumer Defensive
+         Food, beverage, household
+
+
+#1  MU      (Score: 0.85 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Semiconductors
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + RSI 50 — healthy range
+        + MACD histogram positive
+        + ROE 104%
+        + PEG ratio 0.1
+        + Revenue growing +366% YoY
+        + Financial health EXCELLENT
+      Cons:
+        - Negative 6-month momentum: -33%
+        - No recent news found
+        - RS vs SPY: -27% — underperforming
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $760.19
+      Buy Zone: $722.18 — $760.19  (better entry on pullback)
+      Stop:     $631.03  (-17.2%, 2.5x ATR)
+      Target1:  $1147.67  (+50.6%, take half off)
+      Target2:  $1405.98  (+84.6%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#2  LDOS    (Score: 0.84 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Information Technology Services
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Strong momentum: +38% over 6 months
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 57 — healthy range
+        + ROE 28%
+        + PEG ratio 0.8
+        + Financial health GOOD
+        + Strong RS vs SPY: +18% over 3 months
+      Cons:
+        - MACD histogram negative
+        - No recent news found
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Retest of breakout — prior resistance now support
+      Current:  $139.63
+      Buy Zone: $132.65 — $139.63  (better entry on pullback)
+      Stop:     $129.96  (-7.1%, 2.5x ATR)
+      Target1:  $168.65  (+20.4%, take half off)
+      Target2:  $187.99  (+34.2%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#3  TWLO    (Score: 0.82 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Software - Infrastructure
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 43 — healthy range
+        + MACD histogram positive
+        + PEG ratio 0.0
+        + Revenue growing +20% YoY
+        + Financial health GOOD
+      Cons:
+        - Negative 6-month momentum: -8%
+        - No recent news found
+        - RS vs SPY: -34% — underperforming
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $176.22
+      Buy Zone: $167.41 — $176.22  (better entry on pullback)
+      Stop:     $157.23  (-11.0%, 2.5x ATR)
+      Target1:  $233.19  (+31.9%, take half off)
+      Target2:  $271.17  (+53.5%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#4  MDT     (Score: 0.79 | Confidence: HIGH)
+    Sector: Healthcare  |  Industry: Medical Devices
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Strong momentum: +18% over 6 months
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 51 — healthy range
+        + MACD histogram positive
+        + Financial health GOOD
+        + Strong RS vs SPY: +11% over 3 months
+      Cons:
+        - No recent news found
+
+      Verdict [BUY]: Buy — favourable risk/reward.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $94.26
+      Buy Zone: $89.55 — $94.26  (better entry on pullback)
+      Stop:     $89.82  (-4.9%, 2.5x ATR)
+      Target1:  $107.57  (+13.7%, take half off)
+      Target2:  $116.45  (+23.1%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#5  RGA     (Score: 0.77 | Confidence: HIGH)
+    Sector: Financial Services  |  Industry: Insurance - Reinsurance
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Strong momentum: +17% over 6 months
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 43 — healthy range
+        + PEG ratio 0.4
+        + Revenue growing +22% YoY
+        + Financial health GOOD
+      Cons:
+        - MACD histogram negative
+        - No recent news found
+
+      Verdict [BUY]: Buy — favourable risk/reward.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $250.33
+      Buy Zone: $237.81 — $250.33  (better entry on pullback)
+      Stop:     $237.22  (-5.4%, 2.5x ATR)
+      Target1:  $289.65  (+15.3%, take half off)
+      Target2:  $315.87  (+25.8%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+NOTE: Only stocks scoring >= 75% composite confidence shown.
+This is algorithmic output. Always do your own due diligence.
