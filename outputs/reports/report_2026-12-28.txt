@@ -1,0 +1,168 @@
+=== STOCK RECOMMENDATIONS [2026-12-28] ===
+Generated: 2026-12-28 23:08:56
+Universe: 5 HIGH-confidence picks
+
+  MARKET REGIME: BULL_VOLATILE
+  Bull trend intact but volatility elevated
+  SPY: 738.58 | 200-SMA: 733.25 | Vol: 21%
+
+  MACRO: NEUTRAL
+  Macro NEUTRAL: VIX 15.4 (calm), yield curve flat, commodities contraction
+
+================================================================
+  STRONGEST SECTOR ETFs (passive alternative)
+================================================================
+  Use these if you want broad exposure to leading sectors
+  without picking individual stocks.
+
+  #1  XLU    Utilities
+         Power, water
+  #2  XLRE   Real Estate
+         REITs
+  #3  XLP    Consumer Defensive
+         Food, beverage, household
+
+
+#1  VIRT    (Score: 0.84 | Confidence: HIGH)
+    Sector: Financial Services  |  Industry: Capital Markets
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 43 — healthy range
+        + ROE 57%
+        + PEG ratio 0.6
+        + Revenue growing +46% YoY
+        + Financial health GOOD
+      Cons:
+        - MACD histogram negative
+        - Negative 6-month momentum: -10%
+        - No recent news found
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $52.09
+      Buy Zone: $49.49 — $52.09  (better entry on pullback)
+      Stop:     $46.17  (-11.6%, 2.5x ATR)
+      Target1:  $69.86  (+33.7%, take half off)
+      Target2:  $81.71  (+56.5%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#2  NXPI    (Score: 0.81 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Semiconductors
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 56 — healthy range
+        + MACD histogram positive
+        + ROE 29%
+        + PEG ratio 1.2
+        + Revenue growing +19% YoY
+        + Financial health GOOD
+        + Strong RS vs SPY: +19% over 3 months
+      Cons:
+        - No recent news found
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $271.95
+      Buy Zone: $258.35 — $271.95  (better entry on pullback)
+      Stop:     $243.89  (-10.5%, 2.5x ATR)
+      Target1:  $356.12  (+30.5%, take half off)
+      Target2:  $412.23  (+51.2%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#3  DECK    (Score: 0.77 | Confidence: HIGH)
+    Sector: Consumer Cyclical  |  Industry: Footwear & Accessories
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + RSI 42 — healthy range
+        + MACD histogram positive
+        + ROE 44%
+        + PEG ratio 0.4
+        + Financial health GOOD
+      Cons:
+        - Negative 6-month momentum: -26%
+        - No recent news found
+
+      Verdict [BUY]: Buy — favourable risk/reward.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $74.92
+      Buy Zone: $71.17 — $74.92  (better entry on pullback)
+      Stop:     $69.70  (-7.2%, 2.5x ATR)
+      Target1:  $90.59  (+20.5%, take half off)
+      Target2:  $101.04  (+34.5%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#4  TXN     (Score: 0.76 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Semiconductors
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 54 — healthy range
+        + MACD histogram positive
+        + ROE 40%
+        + Revenue growing +28% YoY
+        + Financial health GOOD
+        + Strong RS vs SPY: +10% over 3 months
+      Cons:
+        - No recent news found
+
+      Verdict [BUY]: Buy — favourable risk/reward.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $295.19
+      Buy Zone: $280.43 — $295.19  (better entry on pullback)
+      Stop:     $267.38  (-9.6%, 2.5x ATR)
+      Target1:  $378.62  (+27.9%, take half off)
+      Target2:  $434.25  (+46.7%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#5  ASML    (Score: 0.76 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Semiconductor Equipment & Materials
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + RSI 53 — healthy range
+        + MACD histogram positive
+        + ROE 66%
+        + Revenue growing +55% YoY
+        + Financial health GOOD
+      Cons:
+        - Negative 6-month momentum: -25%
+        - No recent news found
+        - RS vs SPY: -18% — underperforming
+
+      Verdict [HOLD]: Buy — favourable risk/reward.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $1402.11
+      Buy Zone: $1332.00 — $1402.11  (better entry on pullback)
+      Stop:     $1266.62  (-9.9%, 2.5x ATR)
+      Target1:  $1808.59  (+28.6%, take half off)
+      Target2:  $2079.58  (+47.9%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+NOTE: Only stocks scoring >= 75% composite confidence shown.
+This is algorithmic output. Always do your own due diligence.
