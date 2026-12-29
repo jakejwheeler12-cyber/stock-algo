@@ -1,0 +1,167 @@
+=== STOCK RECOMMENDATIONS [2026-12-29] ===
+Generated: 2026-12-29 20:35:21
+Universe: 5 HIGH-confidence picks
+
+  MARKET REGIME: BULL_VOLATILE
+  Bull trend intact but volatility elevated
+  SPY: 736.56 | 200-SMA: 733.66 | Vol: 20%
+
+  MACRO: NEUTRAL
+  Macro NEUTRAL: VIX 15.5 (calm), yield curve flat, commodities contraction
+
+================================================================
+  STRONGEST SECTOR ETFs (passive alternative)
+================================================================
+  Use these if you want broad exposure to leading sectors
+  without picking individual stocks.
+
+  #1  XLU    Utilities
+         Power, water
+  #2  XLP    Consumer Defensive
+         Food, beverage, household
+  #3  XLRE   Real Estate
+         REITs
+
+
+#1  IT      (Score: 0.88 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Information Technology Services
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Strong momentum: +36% over 6 months
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 46 — healthy range
+        + MACD histogram positive
+        + ROE 366%
+        + PEG ratio 1.1
+        + Financial health GOOD
+      Cons:
+        - No recent news found
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $175.97
+      Buy Zone: $167.17 — $175.97  (better entry on pullback)
+      Stop:     $163.10  (-7.5%, 2.5x ATR)
+      Target1:  $214.58  (+21.5%, take half off)
+      Target2:  $240.32  (+36.2%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#2  CTSH    (Score: 0.88 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Information Technology Services
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Strong momentum: +60% over 6 months
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 50 — healthy range
+        + MACD histogram positive
+        + ROE 17%
+        + PEG ratio 1.2
+        + Financial health GOOD
+        + Strong RS vs SPY: +12% over 3 months
+      Cons:
+        - No recent news found
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $61.32
+      Buy Zone: $58.25 — $61.32  (better entry on pullback)
+      Stop:     $57.13  (-7.0%, 2.5x ATR)
+      Target1:  $73.89  (+20.1%, take half off)
+      Target2:  $82.26  (+33.8%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#3  FCNCA   (Score: 0.86 | Confidence: HIGH)
+    Sector: Financial Services  |  Industry: Banks - Regional
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 44 — healthy range
+        + MACD histogram positive
+        + PEG ratio 0.4
+        + Financial health GOOD
+      Cons:
+        - No recent news found
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $2003.44
+      Buy Zone: $1903.27 — $2003.44  (better entry on pullback)
+      Stop:     $1907.70  (-5.0%, 2.5x ATR)
+      Target1:  $2290.65  (+13.9%, take half off)
+      Target2:  $2482.13  (+23.5%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#4  TSM     (Score: 0.84 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Semiconductors
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + RSI 46 — healthy range
+        + MACD histogram positive
+        + ROE 42%
+        + PEG ratio 0.7
+        + Revenue growing +51% YoY
+        + Financial health EXCELLENT
+      Cons:
+        - Negative 6-month momentum: -28%
+        - No recent news found
+        - RS vs SPY: -22% — underperforming
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $343.41
+      Buy Zone: $326.24 — $343.41  (better entry on pullback)
+      Stop:     $314.04  (-8.8%, 2.5x ATR)
+      Target1:  $431.52  (+25.3%, take half off)
+      Target2:  $490.26  (+42.4%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#5  PDD     (Score: 0.84 | Confidence: HIGH)
+    Sector: Consumer Cyclical  |  Industry: Internet Retail
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Strong momentum: +15% over 6 months
+        + RSI 53 — healthy range
+        + ROE 21%
+        + PEG ratio 0.4
+        + Financial health EXCELLENT
+        + Strong RS vs SPY: +17% over 3 months
+      Cons:
+        - MACD histogram negative
+        - No recent news found
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $88.04
+      Buy Zone: $83.64 — $88.04  (better entry on pullback)
+      Stop:     $82.41  (-6.6%, 2.5x ATR)
+      Target1:  $104.93  (+18.8%, take half off)
+      Target2:  $116.18  (+31.6%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+NOTE: Only stocks scoring >= 75% composite confidence shown.
+This is algorithmic output. Always do your own due diligence.
