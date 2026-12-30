@@ -1,0 +1,86 @@
+=== STOCK RECOMMENDATIONS [2026-12-30] ===
+Generated: 2026-12-30 23:36:40
+Universe: 2 HIGH-confidence picks
+
+  MARKET REGIME: BEAR_VOLATILE
+  Confirmed downtrend with elevated fear
+  SPY: 729.61 | 200-SMA: 733.99 | Vol: 21%
+
+  MACRO: NEUTRAL
+  Macro NEUTRAL: VIX 16.8 (calm), yield curve flat, commodities contraction
+
+================================================================
+  STRONGEST SECTOR ETFs (passive alternative)
+================================================================
+  Use these if you want broad exposure to leading sectors
+  without picking individual stocks.
+
+  #1  XLP    Consumer Defensive
+         Food, beverage, household
+  #2  XLU    Utilities
+         Power, water
+  #3  XLRE   Real Estate
+         REITs
+
+
+#1  AZO     (Score: 0.74 | Confidence: MEDIUM)
+    Sector: Consumer Cyclical  |  Industry: Auto Parts
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 47 — healthy range
+        + MACD histogram positive
+        + Financial health GOOD
+        + Strong RS vs SPY: +12% over 3 months
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - Negative 6-month momentum: -5%
+        - No recent news found
+        - No insider transactions in 90 days
+
+      Verdict [HOLD]: Buy — favourable risk/reward.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $3050.76
+      Buy Zone: $2898.22 — $3050.76  (better entry on pullback)
+      Stop:     $2888.34  (-5.5%, 2.5x ATR)
+      Target1:  $3538.03  (+15.6%, take half off)
+      Target2:  $3862.88  (+26.2%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#2  ESLT    (Score: 0.64 | Confidence: MEDIUM)
+    Sector: Industrials  |  Industry: Aerospace & Defense
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Strong momentum: +12% over 6 months
+        + MACD histogram positive
+        + ROE 16%
+        + Revenue growing +17% YoY
+        + Financial health GOOD
+        + Strong RS vs SPY: +31% over 3 months
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - High P/E of 42
+        - No recent news found
+        - No insider transactions in 90 days
+
+      Verdict [HOLD]: Moderate buy — positive but watch the cons.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Retest of breakout — prior resistance now support
+      Current:  $852.13
+      Buy Zone: $809.52 — $852.13  (better entry on pullback)
+      Stop:     $798.72  (-6.5%, 2.5x ATR)
+      Target1:  $1012.37  (+18.4%, take half off)
+      Target2:  $1119.20  (+30.9%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+NOTE: Only stocks scoring >= 82% composite confidence shown.
+This is algorithmic output. Always do your own due diligence.
