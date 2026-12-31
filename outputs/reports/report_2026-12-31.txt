@@ -1,0 +1,83 @@
+=== STOCK RECOMMENDATIONS [2026-12-31] ===
+Generated: 2026-12-31 20:21:32
+Universe: 2 HIGH-confidence picks
+
+  MARKET REGIME: BEAR_VOLATILE
+  Confirmed downtrend with elevated fear
+  SPY: 723.43 | 200-SMA: 734.29 | Vol: 21%
+
+  MACRO: NEUTRAL
+  Macro NEUTRAL: VIX 18.1 (elevated), yield curve flat, commodities contraction
+
+================================================================
+  STRONGEST SECTOR ETFs (passive alternative)
+================================================================
+  Use these if you want broad exposure to leading sectors
+  without picking individual stocks.
+
+  #1  XLP    Consumer Defensive
+         Food, beverage, household
+  #2  XLRE   Real Estate
+         REITs
+  #3  XLV    Healthcare
+         Pharma, biotech, devices
+
+
+#1  AVGO    (Score: 0.84 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Semiconductors
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Positive momentum: +8% over 6 months
+        + MACD histogram positive
+        + ROE 47%
+        + PEG ratio 1.0
+        + Revenue growing +97% YoY
+        + Financial health EXCELLENT
+        + Strong RS vs SPY: +19% over 3 months
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - No recent news found
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Retest of breakout — prior resistance now support
+      Current:  $389.02
+      Buy Zone: $369.57 — $389.02  (better entry on pullback)
+      Stop:     $355.07  (-8.9%, 2.5x ATR)
+      Target1:  $490.87  (+25.8%, take half off)
+      Target2:  $558.77  (+43.2%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#2  TROW    (Score: 0.82 | Confidence: HIGH)
+    Sector: Financial Services  |  Industry: Asset Management
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + MACD histogram positive
+        + ROE 18%
+        + Financial health GOOD
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - Negative 6-month momentum: -21%
+        - No recent news found
+        - RS vs SPY: -7% — underperforming
+
+      Verdict [HOLD]: Risk outweighs reward — avoid or reduce.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $91.74
+      Buy Zone: $87.15 — $91.74  (better entry on pullback)
+      Stop:     $87.27  (-5.1%, 2.5x ATR)
+      Target1:  $105.15  (+14.2%, take half off)
+      Target2:  $114.10  (+24.0%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+NOTE: Only stocks scoring >= 82% composite confidence shown.
+This is algorithmic output. Always do your own due diligence.
