@@ -1,0 +1,149 @@
+=== STOCK RECOMMENDATIONS [2027-01-01] ===
+Generated: 2027-01-01 20:39:44
+Universe: 4 HIGH-confidence picks
+
+  MARKET REGIME: BEAR_VOLATILE
+  Confirmed downtrend with elevated fear
+  SPY: 723.41 | 200-SMA: 734.29 | Vol: 21%
+
+  MACRO: NEUTRAL
+  Macro NEUTRAL: VIX 17.7 (calm), yield curve flat, commodities contraction
+
+================================================================
+  STRONGEST SECTOR ETFs (passive alternative)
+================================================================
+  Use these if you want broad exposure to leading sectors
+  without picking individual stocks.
+
+  #1  XLP    Consumer Defensive
+         Food, beverage, household
+  #2  XLV    Healthcare ← already covered by your picks
+         Pharma, biotech, devices
+  #3  XLRE   Real Estate
+         REITs
+
+
+#1  RMD     (Score: 0.85 | Confidence: HIGH)
+    Sector: Healthcare  |  Industry: Medical Instruments & Supplies
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Strong momentum: +14% over 6 months
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 48 — healthy range
+        + ROE 26%
+        + PEG ratio 0.8
+        + Financial health EXCELLENT
+        + Strong RS vs SPY: +13% over 3 months
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - MACD histogram negative
+        - No recent news found
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Consolidating in a base — accumulate gradually
+      Current:  $237.44
+      Buy Zone: $225.57 — $237.44  (better entry on pullback)
+      Stop:     $226.18  (-4.9%, 2.5x ATR)
+      Target1:  $271.21  (+13.8%, take half off)
+      Target2:  $293.72  (+23.3%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#2  BAM     (Score: 0.84 | Confidence: HIGH)
+    Sector: Financial Services  |  Industry: Asset Management
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Strong momentum: +13% over 6 months
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 46 — healthy range
+        + ROE 42%
+        + PEG ratio 0.1
+        + Revenue growing +72% YoY
+        + Financial health EXCELLENT
+        + Strong RS vs SPY: +21% over 3 months
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - MACD histogram negative
+        - No recent news found
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $50.65
+      Buy Zone: $48.12 — $50.65  (better entry on pullback)
+      Stop:     $48.07  (-5.3%, 2.5x ATR)
+      Target1:  $58.38  (+14.9%, take half off)
+      Target2:  $63.53  (+25.0%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#3  MLI     (Score: 0.83 | Confidence: HIGH)
+    Sector: Industrials  |  Industry: Metal Fabrication
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + RSI 40 — healthy range
+        + MACD histogram positive
+        + ROE 26%
+        + PEG ratio 0.7
+        + Revenue growing +32% YoY
+        + Financial health GOOD
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - Negative 6-month momentum: -9%
+        - No recent news found
+        - RS vs SPY: -12% — underperforming
+
+      Verdict [HOLD]: Buy — favourable risk/reward.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Consolidating in a base — accumulate gradually
+      Current:  $51.06
+      Buy Zone: $48.51 — $51.06  (better entry on pullback)
+      Stop:     $48.51  (-5.2%, 2.5x ATR)
+      Target1:  $58.71  (+14.6%, take half off)
+      Target2:  $63.81  (+24.6%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+#4  TOST    (Score: 0.83 | Confidence: HIGH)
+    Sector: Technology  |  Industry: Software - Infrastructure
+
+    WHY IT WILL INCREASE:
+      Pros:
+        + Strong momentum: +16% over 6 months
+        + Above 200-day SMA with SMA50 in uptrend
+        + RSI 49 — healthy range
+        + MACD histogram positive
+        + ROE 26%
+        + PEG ratio 0.3
+        + Revenue growing +21% YoY
+        + Financial health GOOD
+        + Strong RS vs SPY: +20% over 3 months
+      Cons:
+        - Market regime: BEAR_VOLATILE — Confirmed downtrend with elevated fear
+        - No recent news found
+
+      Verdict [BUY]: Strong buy — multiple factors align with high conviction.
+
+    TRADE PLAN (slippage-adjusted, 0.2% in/out):
+      Setup:    Buy in the buy zone or scale in over 2-3 weeks
+      Current:  $33.43
+      Buy Zone: $31.76 — $33.43  (better entry on pullback)
+      Stop:     $31.09  (-7.2%, 2.5x ATR)
+      Target1:  $40.44  (+20.6%, take half off)
+      Target2:  $45.11  (+34.5%, take rest off)
+      Time:     Hold for ~90 days, reassess on earnings or major news
+
+----------------------------------------------------------------
+
+NOTE: Only stocks scoring >= 82% composite confidence shown.
+This is algorithmic output. Always do your own due diligence.
